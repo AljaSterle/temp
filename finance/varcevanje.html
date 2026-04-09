@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Varčevanje | MojDenar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Moj<span>Denar</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="analiza.html">Analiza</a></li>
+            <li><a href="varcevanje.html" class="active">Varčevanje</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+
+    <main class="container">
+        <h2>Kalkulator varčevanja</h2>
+        <div class="stat-card">
+            <label>Mesečni polog (€):</label>
+            <input type="number" id="monthly-save" value="100">
+            <label>Število mesecev:</label>
+            <input type="number" id="months" value="12">
+            <button onclick="calculateSavings()">Izračunaj</button>
+            <h3 id="savings-result" style="margin-top:20px;">Rezultat: 1200 €</h3>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+    <script>
+        function calculateSavings() {
+            const amount = document.getElementById('monthly-save').value;
+            const months = document.getElementById('months').value;
+            document.getElementById('savings-result').textContent = "Rezultat: " + (amount * months) + " €";
+        }
+    </script>
+</body>
+</html>

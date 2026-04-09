@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analiza | MojDenar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Moj<span>Denar</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="analiza.html" class="active">Analiza</a></li>
+            <li><a href="varcevanje.html">Varčevanje</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+
+    <main class="app-container">
+        <h2>Vnos transakcij</h2>
+        <form id="finance-form">
+            <input type="text" id="transaction-name" placeholder="Opis transakcije" required>
+            <input type="number" id="transaction-amount" placeholder="Znesek (+ prihodek, - strošek)" required>
+            <select id="transaction-category">
+                <option value="Hrana">Hrana</option>
+                <option value="Položnice">Položnice</option>
+                <option value="Zabava">Zabava</option>
+                <option value="Plača">Plača</option>
+            </select>
+            <button type="submit" id="add-btn">Dodaj na seznam</button>
+        </form>
+
+        <div class="filters">
+            <input type="text" id="search-bar" placeholder="Iskanje po opisu...">
+        </div>
+
+        <div id="transaction-list">
+            </div>
+    </main>
+
+    <script src="js/script.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

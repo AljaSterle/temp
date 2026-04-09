@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+    <div class="logo">Slastni<span>Recepti</span></div>
+    <ul class="nav-links">
+        <li><a href="index.html">Domov</a></li>
+        <li><a href="recepti.html">Vsi recepti</a></li>
+        <li><a href="dodaj-recept.html">Dodaj recept</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+    <div class="nav-actions">
+        <button id="theme-toggle">🌙</button>
+    </div>
+</nav>
+    <main>
+        <section class="app-container">
+            <h2>Moja beležka receptov</h2>
+            
+            <form id="recipe-form">
+                <input type="text" id="recipe-name" placeholder="Ime recepta" required>
+                <textarea id="recipe-ingredients" placeholder="Sestavine (loči z vejico)" required></textarea>
+                <select id="recipe-category">
+                    <option value="vse">Izberi kategorijo</option>
+                    <option value="glavna">Glavna jed</option>
+                    <option value="sladica">Sladica</option>
+                    <option value="zajtrk">Zajtrk</option>
+                </select>
+                <button type="submit" id="add-btn">Shrani recept</button>
+            </form>
+    
+            <div class="filters">
+                <input type="text" id="search-bar" placeholder="Išči med svojimi recepti...">
+            </div>
+    
+            <div id="recipe-list" class="grid-container">
+                </div>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+    <script src="js/app.js"></script>
+    
+</body>
+</html>

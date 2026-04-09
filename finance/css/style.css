@@ -1,0 +1,33 @@
+:root {
+    --bg-color: #f4f7f6;
+    --text-color: #2c3e50;
+    --card-bg: #ffffff;
+    --primary-color: #27ae60;
+    --nav-bg: #2c3e50;
+}
+
+[data-theme="dark"] {
+    --bg-color: #1a1a1a;
+    --text-color: #ecf0f1;
+    --card-bg: #2c2c2c;
+    --nav-bg: #000000;
+}
+
+body { font-family: sans-serif; background: var(--bg-color); color: var(--text-color); margin: 0; transition: 0.3s; }
+
+nav { display: flex; justify-content: space-between; padding: 1rem 5%; background: var(--nav-bg); color: white; align-items: center; }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { color: white; text-decoration: none; font-weight: bold; }
+.nav-links a.active { color: var(--primary-color); }
+
+.container, .app-container { max-width: 800px; margin: 2rem auto; padding: 0 20px; }
+.stat-card { background: var(--card-bg); padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 20px; }
+
+form { display: flex; flex-direction: column; gap: 10px; background: var(--card-bg); padding: 20px; border-radius: 10px; }
+input, select, textarea { padding: 10px; border-radius: 5px; border: 1px solid #ddd; }
+button { padding: 10px; background: var(--primary-color); color: white; border: none; border-radius: 5px; cursor: pointer; }
+
+.transaction-item { display: flex; justify-content: space-between; background: var(--card-bg); padding: 15px; margin-top: 10px; border-radius: 5px; border-left: 5px solid #3498db; }
+.expense { border-left-color: #e74c3c; }
+.income { border-left-color: #2ecc71; }
+.highlight { background: rgba(241, 196, 15, 0.2); }

@@ -1,0 +1,73 @@
+:root {
+    --bg-color: #e0f2f1;
+    --text-color: #263238;
+    --card-bg: #ffffff;
+    --primary-color: #0288d1; /* Modra za vreme */
+    --nav-bg: #01579b;
+}
+
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #eceff1;
+    --card-bg: #1e1e1e;
+    --nav-bg: #000000;
+}
+
+body { font-family: 'Segoe UI', sans-serif; background: var(--bg-color); color: var(--text-color); margin: 0; transition: 0.3s; }
+
+nav { display: flex; justify-content: space-between; padding: 1rem 5%; background: var(--nav-bg); color: white; align-items: center; }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { color: white; text-decoration: none; font-weight: 500; }
+.nav-links a.active { border-bottom: 2px solid white; }
+
+.hero { text-align: center; padding: 50px 20px; background: linear-gradient(to bottom, var(--nav-bg), var(--bg-color)); color: white; }
+.temp-display { font-size: 4rem; font-weight: bold; }
+
+.container, .app-container { max-width: 800px; margin: 2rem auto; padding: 0 20px; }
+.grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+
+.stat-card { background: var(--card-bg); padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
+
+form { display: grid; gap: 10px; background: var(--card-bg); padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+input, select, button { padding: 12px; border-radius: 8px; border: 1px solid #ccc; }
+
+.city-item { display: flex; justify-content: space-between; background: var(--card-bg); padding: 15px; margin-top: 10px; border-radius: 8px; border-right: 8px solid var(--primary-color); }
+.highlight { border-right-color: #f39c12; background: rgba(243, 156, 18, 0.1); }
+
+/* Stil za vremensko tabelo */
+.weather-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.weather-table th, .weather-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.weather-table th {
+    background-color: var(--nav-bg);
+    color: white;
+    border-radius: 4px 4px 0 0;
+}
+
+[data-theme="dark"] .weather-table td {
+    border-bottom: 1px solid #444;
+}
+
+.weather-table tr:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .weather-table tr:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* Responsivnost za tabelo na telefonih */
+@media (max-width: 600px) {
+    .weather-table {
+        font-size: 0.8rem;
+    }
+}

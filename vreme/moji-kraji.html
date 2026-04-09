@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>Moji kraji | VremeOnline</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Vreme<span>Online</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Vreme</a></li>
+            <li><a href="napoved.html">7-dnevna napoved</a></li>
+            <li><a href="moji-kraji.html" class="active">Moji kraji</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+
+    <main class="app-container">
+        <h2>Upravljanje priljubljenih krajev</h2>
+        <form id="weather-form">
+            <input type="text" id="city-name" placeholder="Vnesi ime kraja..." required>
+            <input type="number" id="city-temp" placeholder="Trenutna temp. (°C)" required>
+            <select id="weather-desc">
+                <option value="Sončno">Sončno</option>
+                <option value="Oblačno">Oblačno</option>
+                <option value="Deževno">Deževno</option>
+            </select>
+            <button type="submit" id="add-btn">Dodaj kraj</button>
+        </form>
+
+        <div class="filters">
+            <input type="text" id="search-bar" placeholder="Išči med shranjenimi kraji...">
+        </div>
+
+        <div id="city-list" class="list-container">
+            </div>
+    </main>
+
+    <script src="js/script.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

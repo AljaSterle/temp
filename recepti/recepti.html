@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vsi Recepti | SlastniRecepti</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Slastni<span>Recepti</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Domov</a></li>
+            <li><a href="recepti.html" class="active">Vsi recepti</a></li>
+            <li><a href="dodaj-recept.html">Dodaj recept</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+
+    <main>
+        <section class="container">
+            <h2>Priljubljeni recepti</h2>
+            <div class="search-box">
+                <input type="text" id="static-search" placeholder="Išči med recepti..." onkeyup="filterStaticRecipes()">
+            </div>
+
+            <div class="grid-container" id="static-recipe-list">
+                <div class="recipe-card static-item">
+                    <img src="img/palačinke.jpg" alt="Palačinke" class="gallery-img">
+                    <div class="card-content">
+                        <h3>Babičine palačinke</h3>
+                        <p class="category">Sladica</p>
+                        <button class="toggle-btn" onclick="toggleDetails(this)">Prikaži recept</button>
+                        <div class="details" style="display:none;">
+                            <p><strong>Sestavine:</strong> 250g moke, 2 jajci, 500ml mleka, ščepec soli.</p>
+                            <p><strong>Postopek:</strong> Zmešaj sestavine v gladko maso in peci na vročem ognju.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card static-item">
+                    <img src="img/testenine.jpg" alt="Testenine" class="gallery-img">
+                    <div class="card-content">
+                        <h3>Špageti Carbonara</h3>
+                        <p class="category">Glavna jed</p>
+                        <button class="toggle-btn" onclick="toggleDetails(this)">Prikaži recept</button>
+                        <div class="details" style="display:none;">
+                            <p><strong>Sestavine:</strong> 200g špagetov, 100g pancete, 2 rumenjaka, parmezan.</p>
+                            <p><strong>Postopek:</strong> Prepraži panceto, skuhaj testenine in jih vmešaj z jajčno zmesjo izven ognja.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card static-item">
+                    <img src="img/smoothie.jpg" alt="Smoothie" class="gallery-img">
+                    <div class="card-content">
+                        <h3>Zeleni vitaminski smoothie</h3>
+                        <p class="category">Zajtrk</p>
+                        <button class="toggle-btn" onclick="toggleDetails(this)">Prikaži recept</button>
+                        <div class="details" style="display:none;">
+                            <p><strong>Sestavine:</strong> 1 banana, prgišče špinače, 1 jabolko, voda.</p>
+                            <p><strong>Postopek:</strong> Vse sestavine zmešaj v blenderju do gladkega.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="lightbox" class="modal" onclick="this.style.display='none'">
+        <img class="modal-content" id="img-expanded">
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

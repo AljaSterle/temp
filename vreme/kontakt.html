@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | VremeOnline</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Vreme<span>Online</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Vreme</a></li>
+            <li><a href="napoved.html">7-dnevna napoved</a></li>
+            <li><a href="moji-kraji.html">Moji kraji</a></li>
+            <li><a href="kontakt.html" class="active">Kontakt</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+
+    <main class="container">
+        <h2>Kontaktirajte meteorološko ekipo</h2>
+        <div class="stat-card">
+            <form id="contact-form">
+                <label for="name">Ime:</label>
+                <input type="text" id="name" placeholder="Vaše ime" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="vas@email.com" required>
+                
+                <label for="message">Sporočilo:</label>
+                <textarea id="message" rows="5" placeholder="Vprašajte nas karkoli o vremenu..." required></textarea>
+                
+                <button type="submit">Pošlji povpraševanje</button>
+            </form>
+        </div>
+    </main>
+
+    <footer><p>&copy; 2026 VremeOnline - Praktično delo</p></footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
