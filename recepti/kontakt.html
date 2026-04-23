@@ -5,15 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kontakt | SlastniRecepti</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="img/icon.png">
+
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+
 </head>
 <body>
     <nav>
-    <div class="logo">Slastni<span>Recepti</span></div>
+    <div class="logo">SlastniRecepti</div>
     <ul class="nav-links">
         <li><a href="index.html">Domov</a></li>
         <li><a href="recepti.html">Vsi recepti</a></li>
         <li><a href="dodaj-recept.html">Dodaj recept</a></li>
-        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="kontakt.html"  class="active">Kontakt</a></li>
     </ul>
     <div class="nav-actions">
         <button id="theme-toggle">🌙</button>
@@ -21,7 +30,7 @@
 </nav>
 
     <main class="container">
-        <h2>Stopi v stik z nami</h2>
+        <h2>Pošlji mi mail:</h2>
         <div class="contact-wrapper">
             <form id="contact-form">
                 <div class="form-group">
@@ -42,7 +51,7 @@
                 <button type="submit">Pošlji sporočilo</button>
             </form>
             <div id="form-success" style="display:none; color: green; margin-top: 20px;">
-                Hvala! Vaše sporočilo je bilo uspešno poslano.
+                Vaše sporočilo je bilo uspešno poslano! Seveda ne na pravi mail :)
             </div>
         </div>
     </main>

@@ -5,12 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Slastni Recepti | Domov</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="img/icon.png">
+
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
 </head>
 <body>
     <nav>
-        <div class="logo">Slastni<span>Recepti</span></div>
+        <div class="logo">SlastniRecepti</div>
         <ul class="nav-links">
-            <li><a href="index.html">Domov</a></li>
+            <li><a href="index.html" class="active">Domov</a></li>
             <li><a href="recepti.html">Vsi recepti</a></li>
             <li><a href="dodaj-recept.html">Dodaj recept</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
@@ -21,25 +29,29 @@
     </nav>
 
     <header class="hero">
-        <h1>Dobrodošli v svetu okusov</h1>
-        <p>Poiščite navdih za današnje kosilo ali delite svoj najljubši recept z nami.</p>
+        <h1>Dobrodošli v svetu receptov</h1>
+        <p>Poiščite navdih za današnje kosilo sli pa si zapiši svoj recept.</p><br><br>
     </header>
 
     <main>
         <section class="featured">
             <h2>Recept tedna</h2>
-            <div class="recipe-card">
-                <img src="img/recept1.jpg" alt="Slika recepta pica">
-                <div class="card-content">
-                    <h3>Domača Pizza Margherita</h3>
-                    <p>Klasika, ki nikoli ne razočara. Pripravljena v le 20 minutah.</p>
-                </div>
+            <div class="featured-container">
+                <div class="recipe-card featured-card">
+                    <img src="img/pica.jpg" alt="Slika recepta pica">
+                    <div class="card-content">
+                        <h3>Domača Pizza</h3>
+                        <p>Klasika, ki nikoli ne razočara. Pripravljena v le 20 minutah.</p>
+                    </div>
             </div>
+            </div>
+            <p>Če si želiš pogledat še ostale recepte prečekiraj </p>
+            <a href="recepti.html" class="btn-link">Vse recepte</a>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2024 Ime Priimek - Šolski projekt</p>
+        <p>&copy; 2026 Alja Sterle - Stran z recepti</p>
     </footer>
 
     <script src="js/script.js"></script>

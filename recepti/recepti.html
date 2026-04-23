@@ -5,10 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vsi Recepti | SlastniRecepti</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="img/icon.png">
+
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
 </head>
 <body>
     <nav>
-        <div class="logo">Slastni<span>Recepti</span></div>
+        <div class="logo">SlastniRecepti</div>
         <ul class="nav-links">
             <li><a href="index.html">Domov</a></li>
             <li><a href="recepti.html" class="active">Vsi recepti</a></li>
@@ -29,7 +37,7 @@
                 <div class="recipe-card static-item">
                     <img src="img/palačinke.jpg" alt="Palačinke" class="gallery-img">
                     <div class="card-content">
-                        <h3>Babičine palačinke</h3>
+                        <h3>Palačinkee</h3>
                         <p class="category">Sladica</p>
                         <button class="toggle-btn" onclick="toggleDetails(this)">Prikaži recept</button>
                         <div class="details" style="display:none;">
@@ -55,7 +63,7 @@
                 <div class="recipe-card static-item">
                     <img src="img/smoothie.jpg" alt="Smoothie" class="gallery-img">
                     <div class="card-content">
-                        <h3>Zeleni vitaminski smoothie</h3>
+                        <h3>Kao zdrav smoothie</h3>
                         <p class="category">Zajtrk</p>
                         <button class="toggle-btn" onclick="toggleDetails(this)">Prikaži recept</button>
                         <div class="details" style="display:none;">
